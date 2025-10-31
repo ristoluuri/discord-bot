@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Executables / build artifacts
+*.exe
+build/
+dist/
+*.spec
+
+# Auto-generated data (optional)
+daily_snapshots.json
+
+# OS or editor files
+.DS_Store
+*.log
